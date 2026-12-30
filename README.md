@@ -16,7 +16,7 @@ Get the latest APK from the [Releases](https://github.com/sarib2005/Kiroku-App/r
 2. Open it on your Android phone and allow installation from your browser or file manager if asked.
 3. Install and open Kiroku.
 
-The app checks for updates on its own and lets you know when a new version is ready.
+The app checks for updates on its own. Most updates download quietly and apply the next time you open Kiroku, and when a new APK is needed, the app lets you know.
 
 ## Features
 
@@ -26,13 +26,23 @@ The app checks for updates on its own and lets you know when a new version is re
 - Statuses for Watching/Reading, Wishlist, On Hold, Dropped and Completed
 - Episode, chapter and volume progress, so you always know where you left off
 - "Mark as caught up" for anime that are still airing
-- A library you can search, filter and group by franchise
+- A library you can search, filter and group by franchise, with multi-part manga series shown as one card
+- Export your library as a JSON backup or a CSV spreadsheet
 - Hide individual titles from your public profile
 - Can't find a title? Add it yourself, and once it has been checked it shows up for everyone to track, rate and comment on
+
+**Save it from anywhere**
+- **Share to Kiroku:** send a screenshot, link or name from Instagram, TikTok or any other app straight to your Wishlist
+- Share a screenshot of an anime scene and Kiroku finds the anime and episode
+- Not sure what it is? Save it for later and identify it when you're ready
+- Saved titles show up as reminders on Home
 
 **Build a habit**
 - An activity heatmap on your profile that shows every day you watched or read
 - Daily streaks with an animated flame that grows the longer you keep going
+- A Stats page with your watch time, episodes and chapters, ratings, favorite genres and monthly completions
+- **Kiroku Wrapped 2026:** your year as a full-screen story, with a card you can share (available for a limited time)
+- A profile banner made from your own covers, with your anime and manga numbers at a glance
 - Friends can see your activity, and so can everyone else if your profile is public
 
 **Discover what's next**
@@ -57,23 +67,24 @@ The app checks for updates on its own and lets you know when a new version is re
 - Rate Kiroku itself and see what other users think
 
 **Share with friends**
-- Public or private profiles
+- Profiles are public by default, and you can switch yours to private at any time
 - Find people from suggestions, the most active users this week, or search, then add friends and see who's online
 - **Taste match:** open a friend or any public profile to see how alike your tastes are, the titles you both loved and where you disagree
-- Chat with friends and send them recommendations
+- Chat with friends and send them recommendations, with swipe to reply and 15 minutes to edit a message
 - Comments on every title, with replies and notifications when someone answers you
-- Vote in the **Weekly poll** from Home or Community and see how everyone else voted
+- Vote in the **Weekly poll** from Home or Community, see how everyone else voted and join the discussion in the comments
 - Climb the global and friends leaderboards
 
 **Smooth and reliable**
-- Fast loading with cached data and skeleton screens instead of blank pages
+- Pages load quickly, with placeholders instead of blank screens
 - Clear offline and AniList-outage messages, with a Retry button
 - Bottom sheets that slide in smoothly and can be swiped down to close
 
 **Easy to start**
 - Sign in with email, Google, AniList or MyAnimeList
 - Import your existing list from AniList or MyAnimeList
-- Sync your library any time to pull in your latest AniList and MyAnimeList updates
+- Once your account is connected, changes you make on AniList or MyAnimeList sync to your Kiroku library automatically
+- Your AniList or MyAnimeList list needs to be public to import or sync it
 
 ## What Kiroku isn't
 
